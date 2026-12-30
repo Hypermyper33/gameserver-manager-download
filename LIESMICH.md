@@ -113,6 +113,10 @@ Unter „Einstellungen“ > „Discord-Bot“ schaltest du jede dieser Funktione
 
 Stürzt ein Server ab, antwortet er nicht mehr oder klappt ein Backup nicht, erscheint unten rechts eine Meldung von Windows. Das schaltest du unter „Einstellungen“ > „Programm“ aus. Beim Server unter „Einstellungen“ > „Erweitert“ kannst du einschalten, dass er neu startet, wenn er etwa 5 Minuten nicht mehr antwortet. Die Spieler werden vorher gewarnt. Dort stellst du auch ein, ob der Server oder dein eigenes Spiel Vorrang hat.
 
+Nach einem Absturz steht beim Server unter „Überblick“ ein Absturzbericht mit den letzten Zeilen der Konsole. „Bericht kopieren“ legt ihn in die Zwischenablage. Für mehr erstellst du unter „Einstellungen“ > „Programm“ eine „Datei für die Fehlersuche“. Passwörter und Token aus den Einstellungen sind nicht dabei. Namen und Adressen von Spielern können darin stehen, sieh sie dir vor dem Weitergeben an.
+
+Unter „Überwachung“ steht bei den Laufwerken, wann sie voraussichtlich voll sind, sobald es an fünf Tagen Werte gibt. „Server im Vergleich“ zeigt alle Server nebeneinander. Unter „Einstellungen“ > „Programm“ warnt dich Windows auf Wunsch, wenn die CPU zu heiß wird.
+
 ## Boxen anordnen
 
 Auf der Übersicht, in der Überwachung und auf der ersten Seite jedes Servers klickst du auf „Boxen anordnen“. Dann ziehst du die Boxen an ihren Platz, änderst unten rechts die Größe oder blendest sie aus. „Standard“ stellt alles wieder her. Die Anordnung gilt für alle Server und liegt in `data\ui.json`.
@@ -126,6 +130,20 @@ Unter „Dateien“ änderst du die Dateien des Servers, als Formular mit Erklä
 Beides stellst du beim Server unter „Zeitplan“ ein. Es läuft nur, solange das Programm offen und der PC wach ist. Automatisch gelöscht werden nur automatische Backups. Bei Spielen mit Datenbank-Welten (Conan Exiles, Soulmask, Minecraft Bedrock, Vintage Story) gehen Backups nur bei gestopptem Server: Nimm dort den automatischen Neustart mit Backup.
 
 Auf der Übersicht sichert „Alle sichern“ alle Server nacheinander. Mit „Notiz“ schreibst du zu einem Backup, wofür es ist, und schützt es vor dem Löschen. Lief ein Server und gibt es kein Backup aus den letzten 7 Tagen, erinnert dich das Programm.
+
+### Was der Server noch von selbst macht
+
+Weiter unten im „Zeitplan“ schaltest du einzeln ein, was du brauchst. Zuerst ist alles aus.
+
+- **Nach Zeitplan starten und stoppen:** zu festen Uhrzeiten, auf Wunsch nur an bestimmten Tagen. Vor dem Stoppen werden die Spieler gewarnt.
+- **Leeren Server stoppen:** nach 5 bis 720 Minuten ohne Spieler. Das geht nur bei Spielen, die melden, wie viele gerade spielen.
+- **Neustart warten lassen:** Der geplante Neustart verschiebt sich, solange jemand spielt, höchstens um 3 Stunden. Der Schalter steht bei „Automatische Neustarts“.
+- **Spieler begrüßen und Ansagen:** Nachrichten im Chat, wenn das Spiel das kann.
+- **Befehle nach Zeitplan:** bis zu fünf Befehle für die Konsole.
+
+Unter „Einstellungen“ > „Programm“ > „Dieser PC“ hältst du den PC wach, solange ein Server läuft, lässt Server beim Start mit Windows nacheinander starten oder den PC herunterfahren, wenn der Zeitplan den letzten Server gestoppt hat. Heruntergefahren wird nur, wenn seit 10 Minuten niemand Maus oder Tastatur benutzt hat. Zwei Minuten vorher kommt eine Meldung, eine Bewegung der Maus bricht ab.
+
+Diese Schalter gibt es nur im Windows-Fenster, nicht im Browser.
 
 ### Zweiter Ort für Backups
 
