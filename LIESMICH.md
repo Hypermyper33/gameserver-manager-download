@@ -90,6 +90,7 @@ Mit dem Bot sehen deine Freunde in Discord, welche Server laufen und wer wie lan
 3. Schalte auf derselben Seite „Public Bot“ aus und speichere, solange nur du den Bot auf Discord-Server holst. Lehnt Discord das ab, stelle links unter „Installation“ den „Install Link“ zuerst auf „None“.
 4. Trag den Token im Programm unter „Bot“ ein und speichere.
 5. Steht dort „Online“, klicke auf „Bot auf einen Discord-Server holen“ und wähle deinen Server aus.
+6. Klicke unter „Wo der Bot antwortet“ auf „Neu laden“, schalte den Discord-Server frei und speichere. Vorher antwortet der Bot dort nicht.
 
 **Mehrere Discord-Server:** Mit demselben Knopf holst du den Bot auf jeden weiteren Discord-Server, den du verwalten darfst. Soll ein Freund ihn auf seinen eigenen holen, schalte im Entwicklerportal „Public Bot“ ein und schick ihm den Link („Link kopieren“). Klicke danach auf der Seite „Discord“ unter „Wo der Bot antwortet“ auf „Neu laden“, schalte seinen Server frei und speichere. Auf allen anderen verrät der Bot nichts. Nur die Spielerzahl unter seinem Namen sieht man auch dort, die schaltest du unter „Einstellungen“ > „Discord-Bot“ aus. Nachrichten wie „Server ist online“ kommen weiter nur in den einen Kanal, dessen Webhook du eingetragen hast.
 
