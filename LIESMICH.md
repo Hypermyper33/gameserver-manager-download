@@ -111,15 +111,21 @@ Unter „Einstellungen“ > „Discord-Bot“ schaltest du jede dieser Funktione
 
 ## Vom Handy aus steuern
 
-Mit der Android-App startest und stoppst du Server, siehst Spieler und Spielzeiten, wirfst Spieler raus oder sperrst sie, liest die Konsole, schickst Befehle und erstellst Backups. Löschen und Einstellungen ändern geht nur am PC. Für das iPhone gibt es keine App.
+Mit der Android-App startest und stoppst du Server, siehst Spieler und Spielzeiten, wirfst Spieler raus oder sperrst sie, liest die Konsole, schickst Befehle und erstellst Backups. Mit „Voller Zugriff“ geht fast alles andere auch. Für das iPhone gibt es keine App.
 
 1. Kopiere die Datei `.apk` auf das Handy und öffne sie. Android fragt, ob du Apps aus dieser Quelle erlaubst, weil sie nicht aus dem Play Store kommt.
 2. Öffne am PC links die Seite „Handy“ und schalte den Zugang ein. Fragt Windows nach der Firewall, erlaube private Netzwerke.
 3. Klicke auf „QR-Code anzeigen“ und scanne ihn mit der App. Er gilt 5 Minuten und nur für ein Handy.
 
+**Voller Zugriff:** Schalte ihn am PC auf der Seite „Handy“ beim jeweiligen Handy ein. In der App erscheint dann „Alle Funktionen öffnen“: Server anlegen und löschen, Einstellungen, Konfigurationsdateien, Zeitplan und auch das Update des Programms am PC („Einstellungen“ > „Programm-Update“). Gespeicherte Passwörter und den Token des Bots zeigt die App nicht. Eine Ausnahme: Im Einladungstext für Freunde steht das Passwort des Servers. Konfigurationsdateien, in denen Passwörter stehen könnten, zeigt die App nur als einzelne Werte und nicht als Text. Was nur am PC Sinn ergibt, fehlt auf dem Handy, zum Beispiel Import, Export, Ordner öffnen und „Programm beenden“.
+
+**Von unterwegs:** Dafür brauchst du Tailscale, für private Nutzung kostenlos. Installiere es auf dem PC (tailscale.com) und auf dem Handy (Play Store) und melde dich auf beiden mit demselben Konto an. Am Router änderst du nichts. Öffne die App danach einmal zu Hause, dann kennt sie den Weg. Unterwegs muss Tailscale auf dem Handy eingeschaltet sein und der PC laufen.
+
+**Neue Versionen der App** bringt das Programm am PC mit. Gibt es eine, zeigt die App „App aktualisieren“, und Android fragt noch einmal nach. Von Version 1.0.0 der App musst du einmal von Hand wechseln: die neue `.apk` öffnen, die Verbindung bleibt.
+
 **Backups aufs Handy:** Schalte am PC auf der Seite „Handy“ „Backups aufs Handy“ ein und in der App „Automatisch holen“. Das Handy holt dann im WLAN etwa jede Stunde das neueste Backup jedes Servers, prüft die Länge und behält die letzten 3. Sie liegen im Ordner `Download/Gameserver-Backups`, dort bleiben sie auch ohne die App. In Backups stehen Passwörter aus den Dateien des Servers, gib sie also nicht weiter.
 
-Die App braucht Android 10 oder neuer. Handy und PC müssen im selben WLAN sein, von unterwegs geht es nicht. Findet die App den PC nicht, ist dein Netzwerk in Windows vielleicht als „öffentlich“ eingestellt, oder der PC hat eine neue Adresse bekommen. Dann entferne das Handy und scanne einen neuen Code. Verlierst du ein Handy, klicke auf der Seite „Handy“ auf „Entfernen“, dann kommt es nicht mehr an deine Server.
+Die App braucht Android 10 oder neuer. Zum Verbinden müssen Handy und PC im selben WLAN sein. Findet die App den PC nicht, ist dein Netzwerk in Windows vielleicht als „öffentlich“ eingestellt, oder der PC hat eine neue Adresse bekommen. Dann entferne das Handy und scanne einen neuen Code. Verlierst du ein Handy, klicke auf der Seite „Handy“ auf „Entfernen“, dann kommt es nicht mehr an deine Server.
 
 ## Wenn etwas nicht stimmt
 
