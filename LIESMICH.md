@@ -135,6 +135,12 @@ Nach einem Absturz steht beim Server unter „Überblick“ ein Absturzbericht m
 
 Unter „Überwachung“ steht bei den Laufwerken, wann sie voraussichtlich voll sind, sobald es an fünf Tagen Werte gibt. „Server im Vergleich“ zeigt alle Server nebeneinander. Unter „Einstellungen“ > „Programm“ warnt dich Windows auf Wunsch, wenn die CPU zu heiß wird.
 
+## Fehler melden und Verbesserungen vorschlagen
+
+Oben links im Fenster öffnet „Feedback“ ein kleines Formular (im Browser und auf einem Handy mit vollem Zugriff steht es im Menü). Wähle „Fehler melden“ oder „Verbesserung vorschlagen“, schreib eine kurze Überschrift und eine Beschreibung und klicke auf „Senden“. Einen Kontakt für Rückfragen gibst du nur an, wenn du möchtest.
+
+Die Nachricht geht über Discord an den Entwickler des Programms. Ein Discord-Konto brauchst du nicht. Ohne deinen Klick auf „Senden“ wird nichts verschickt. Bei einem Fehler kannst du technische Angaben anhängen: Version, RAM, freier Platz sowie Spiel und Zustand deiner Server. Du siehst vorher genau, was mitgeht. Namen, Adressen und das Protokoll sind nicht dabei.
+
 ## Boxen anordnen
 
 Auf der Übersicht, in der Überwachung und auf der ersten Seite jedes Servers klickst du auf „Boxen anordnen“. Dann ziehst du die Boxen an ihren Platz, änderst unten rechts die Größe oder blendest sie aus. „Standard“ stellt alles wieder her. Die Anordnung gilt für alle Server und liegt in `data\ui.json`.
