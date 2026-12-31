@@ -31,6 +31,18 @@ Die Angaben stammen aus LinuxGSM, den Pterodactyl-Eggs und von den Herstellern. 
 
 Wähle bei Minecraft die Variante „Modpack“. Packs von Modrinth, FTB und einigen anderen lädt das Programm selbst. Bei CurseForge-Packs lädst du das **Server-Pack** auf der verlinkten Seite herunter und wählst die Datei aus. Der erste Start dauert oft mehrere Minuten.
 
+## Plugins und Mods
+
+Jeder Minecraft-Server hat oben den Reiter „Plugins“ (Paper, Purpur) oder „Mods“ (Fabric, Forge, NeoForge, Quilt und Modpacks). Das originale Minecraft kann beides nicht laden, wähle dafür unter „Einstellungen“ eine andere Variante.
+
+- **Suchen:** Du findest nur, was zu deinem Server und deiner Minecraft-Version passt. Plugins kommen von Modrinth oder SpigotMC, Mods von Modrinth. Bezahlte Plugins und solche, die auf einer anderen Seite liegen, öffnen nur ihre Seite. Lade sie dort und lege die Datei in den Ordner `plugins`.
+- **Installieren, aktualisieren, entfernen:** Du siehst vorher genau, was passiert. Was ein Plugin oder Mod noch braucht, kommt mit, wenn Modrinth es nennt. Fehlt danach etwas, steht es dabei. Läuft der Server, wird er dafür gestoppt und wieder gestartet.
+- **Backup:** Vor jeder Änderung sichert das Programm Welt, Plugins, Mods und Einstellungen. Die letzten 5 dieser Backups bleiben, dazu alle, die du schützt.
+- **Warnungen:** Falscher Servertyp, falsche Version, fehlende oder doppelte Dateien und Konflikte stehen direkt beim Eintrag, auch bei Dateien, die du selbst in den Ordner gelegt hast.
+- **Verlauf:** Hier steht, was wann installiert, aktualisiert oder entfernt wurde.
+
+Plugins und Mods sind Programme, die auf deinem PC laufen. Installiere nur, was du kennst. Bei SpigotMC lässt sich nicht prüfen, ob eine Datei unverändert ankommt, bei Modrinth schon. Vom Handy aus geht das alles absichtlich nicht.
+
 ## Import, Export und Rückgängig
 
 „Neuer Server“ > „Vorhandenen Server importieren“ übernimmt Einstellungen, Welten, Mods und Plugins aus einem anderen Ordner. Du siehst vorher, was sich ändert. Am Original wird nichts geändert, und jeder Import lässt sich rückgängig machen. Exporte liegen in `data\exports`, Passwörter sind nur drin, wenn du es ankreuzt.
@@ -151,7 +163,7 @@ Unter „Dateien“ änderst du die Dateien des Servers, als Formular mit Erklä
 
 ## Automatische Backups und Neustarts
 
-Beides stellst du beim Server unter „Zeitplan“ ein. Es läuft nur, solange das Programm offen und der PC wach ist. Automatisch gelöscht werden nur automatische Backups. Bei Spielen mit Datenbank-Welten (Conan Exiles, Soulmask, Minecraft Bedrock, Vintage Story) gehen Backups nur bei gestopptem Server: Nimm dort den automatischen Neustart mit Backup.
+Beides stellst du beim Server unter „Zeitplan“ ein. Es läuft nur, solange das Programm offen und der PC wach ist. Automatisch gelöscht werden nur Backups, die das Programm selbst erstellt hat. Bei Spielen mit Datenbank-Welten (Conan Exiles, Soulmask, Minecraft Bedrock, Vintage Story) gehen Backups nur bei gestopptem Server: Nimm dort den automatischen Neustart mit Backup.
 
 Auf der Übersicht sichert „Alle sichern“ alle Server nacheinander. Mit „Notiz“ schreibst du zu einem Backup, wofür es ist, und schützt es vor dem Löschen. Lief ein Server und gibt es kein Backup aus den letzten 7 Tagen, erinnert dich das Programm.
 
